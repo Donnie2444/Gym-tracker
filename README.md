@@ -4,10 +4,13 @@
 
 <br>
 
-**[▶ Try the clickable prototype](https://www.figma.com/proto/vxiGwUDEIOBVLBz524HMcT/Gym-Tracker-Assignment-2?node-id=10-245&starting-point-node-id=10-245&scaling=scale-down)**
-&nbsp;·&nbsp; [Figma file](https://www.figma.com/design/vxiGwUDEIOBVLBz524HMcT/Gym-Tracker-Assignment-2?node-id=0-1)
-&nbsp;·&nbsp; [Assignment 1 (PDF)](docs/research/Assignment_1_Research_and_Personas.pdf)
+**[▶ Try the high-fidelity prototype](https://www.figma.com/proto/bhNfGr7xLD83PZFy8pxLTc/Gym-Tracker-App-for-Beginners-%E2%80%93-Assignment-3--Adonay-Gebrewold-?node-id=1-79&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A79&show-proto-sidebar=1)**
+&nbsp;·&nbsp; [Figma file](https://www.figma.com/design/bhNfGr7xLD83PZFy8pxLTc)
+&nbsp;·&nbsp; [Take the usability test](https://t.maze.co/625322984)
+<br>
+[Assignment 1 (PDF)](docs/research/Assignment_1_Research_and_Personas.pdf)
 &nbsp;·&nbsp; [Assignment 2 (PDF)](docs/design/Assignment_2_Process_Flows_and_Wireframes.pdf)
+&nbsp;·&nbsp; [Assignment 3 (PDF)](docs/prototype/Assignment_3_Prototype_and_Evaluation.pdf)
 
 <sub>User Interface and Interaction Design · Faculty of Informatics and Digital Technologies, University of Rijeka · 2026</sub>
 
@@ -30,7 +33,7 @@ So this project asks one question:
 <div align="center">
 <img src="docs/assets/prototype.gif" alt="Click-through of the prototype: welcome, onboarding, today, logging a set, progress" width="420">
 <br>
-<sub>A beginner's first session, from the welcome screen to the progress tab. <a href="https://www.figma.com/proto/vxiGwUDEIOBVLBz524HMcT/Gym-Tracker-Assignment-2?node-id=10-245&starting-point-node-id=10-245&scaling=scale-down">Click through it yourself in Figma →</a></sub>
+<sub>A beginner's first session in the Assignment 2 wireframes, from the welcome screen to the progress tab. <a href="https://www.figma.com/proto/vxiGwUDEIOBVLBz524HMcT/Gym-Tracker-Assignment-2?node-id=10-245&starting-point-node-id=10-245&scaling=scale-down">Click through the wireframes in Figma →</a></sub>
 </div>
 
 <br>
@@ -43,7 +46,7 @@ So this project asks one question:
 |---|---|---|
 | 🔎 | **[1. Research and personas](docs/research/Assignment_1_Research_and_Personas.pdf)** | Market analysis, a competitive audit of Hevy, Strong and Fitbod, a 15-person survey, and 3 personas |
 | 🧭 | **[2. Process flows and wireframes](docs/design/Assignment_2_Process_Flows_and_Wireframes.pdf)** | 5 process flows with every failure path, 40 wireframes, a Nielsen heuristic check, and a Figma click-through |
-| 🎨 | **3. High-fidelity prototype and testing** | *Coming next* |
+| 🎨 | **[3. High-fidelity prototype and testing](docs/prototype/Assignment_3_Prototype_and_Evaluation.pdf)** | 40 high-fidelity screens from one design system, a linked Figma prototype, a remote usability test in Maze, SUS, a heuristic and contrast check, and a v2 of the screens with problems |
 
 ---
 
@@ -182,6 +185,60 @@ Every screen has an ID (**A** app, **O** onboarding, **W** workout, **H** habit,
 | 📱 **Wireframes**: all 40 screens, one section per flow | [Open in Figma](https://www.figma.com/design/vxiGwUDEIOBVLBz524HMcT/Gym-Tracker-Assignment-2?node-id=10-3) |
 | 🗺️ **Whole project**: each flow next to its wireframes | [Open in Figma](https://www.figma.com/design/vxiGwUDEIOBVLBz524HMcT/Gym-Tracker-Assignment-2?node-id=0-1) |
 
+## 🎨 Assignment 3: High-fidelity prototype and testing
+
+### From wireframes to real screens
+
+I kept everything from Assignment 2: the same five flows, the same 40 screens and the same screen IDs. First I designed four screens in high fidelity to decide the look, then turned the colours, text styles and repeated parts into a small design system (18 colour styles, 12 text styles, 12 components) and built every other screen from it.
+
+<img src="docs/assets/hifi-gallery.png" alt="All 40 high-fidelity screens" width="100%">
+
+<details>
+<summary><b>The five flows in high fidelity</b></summary>
+
+<br>
+
+<img src="docs/prototype/mockups/flow1.png" alt="Flow 1 mockups" width="100%">
+<img src="docs/prototype/mockups/flow2.png" alt="Flow 2 mockups" width="100%">
+<img src="docs/prototype/mockups/flow3.png" alt="Flow 3 mockups" width="100%">
+<img src="docs/prototype/mockups/flow4.png" alt="Flow 4 mockups" width="100%">
+<img src="docs/prototype/mockups/flow5.png" alt="Flow 5 mockups" width="100%">
+
+</details>
+
+### How I tested it
+
+An unmoderated remote test in **Maze**: eight tasks taken from the personas, an ease question after each task, and the System Usability Scale (SUS) at the end. I shared the link in a student group. 13 people opened it, **8 started the tasks and 6 finished everything**. The test is still open: [try it yourself](https://t.maze.co/625322984).
+
+### What it showed
+
+| | Result |
+|---|---|
+| ✅ Task success | **92%** (48 of 52 tasks) |
+| 🙂 Average ease | **6.3 / 7** |
+| 📊 SUS score | **86.7** (the average app scores about 68) |
+
+<img src="docs/assets/results-tasks.png" alt="Success rate and ease per task" width="100%">
+<img src="docs/assets/results-sus.png" alt="SUS score per participant" width="100%">
+
+The screens themselves worked: once people found the right screen, they knew what to do. The real problems were all about **finding the way**. The clearest one was on the account screen (O8), where most people created an account even though they didn't have to.
+
+<img src="docs/assets/clicks-o8.png" alt="Where participants tapped on the account screen O8" width="55%">
+
+### What I changed (v2)
+
+Every problem got a severity rating, and the serious ones got a new version of the screen, linked into the prototype:
+
+- **O8 and W8:** starting is now the main action ("Start my first week", no account needed). Signing up moved to its own screen (O8b), and saving progress is offered again on W8, after the first workout.
+- **W3:** the video card is now the way to "How to do it", Finish moved to the top bar, and Swap is a real button.
+- **P1:** the exercises are at the top, with a hint and a chevron on every row, so they look tappable.
+- **A5:** the Plan tab shows the reminder time, one tap away from the reminder settings.
+
+<img src="docs/assets/before-after-o8.png" alt="O8 before and after testing" width="70%">
+<img src="docs/assets/before-after-w3.png" alt="W3 before and after testing" width="48%">
+
+I also checked the design against Nielsen's ten heuristics and the WCAG 2.1 contrast rules. Two text colours (small orange links and the light grey hints) were too light, so I fixed them in the design system, which updated every screen at once.
+
 ---
 
 ## Roadmap
@@ -195,21 +252,21 @@ This repo grows the way a real product does: research first, then design, then a
 | 3 | **Backend**: Django REST Framework + PostgreSQL, one module per flow | ⏳ Next |
 | 4 | **Frontend**: React + TypeScript app, built in wireframe style first | ⏳ Planned |
 | 5 | **Ship**: live demo, end-to-end tests that click through the 5 flows | ⏳ Planned |
-| 6 | **High-fidelity UI** from Assignment 3 and usability-test fixes | ⏳ Planned |
+| 6 | **High-fidelity UI** from Assignment 3, with the usability-test fixes | 🎨 Designed in Figma, ⏳ to build |
 
-## What I'll test next
+## What the test answered
 
-The design is still a set of assumptions until real people use it. In Assignment 3 the wireframes become high-fidelity mockups, and I'll test questions like:
+The questions I left open in Assignment 2, and what the test said:
 
-- Do beginners find **How to do it** on the exercise screen without being told where it is?
-- Does a **weekly streak** feel fair, or do people expect a daily one?
-- Do people answer **"How did it feel?"** often enough for the weekly suggestion to work?
-- Is the optional **Plus price** acceptable?
+- **Do beginners find How to do it on the exercise screen?** Mostly, but not easily. That's why W3 changed in v2.
+- **Does a weekly streak feel fair?** Everyone found the missed-workout path and nobody asked for a daily streak, but real use over several weeks would show more.
+- **Do people answer "How did it feel?" often enough?** and **Is the Plus price acceptable?** A prototype can't answer these, so they stay open for the real app.
 
 ## What I learned
 
 - **Start from the failure paths.** Asking "what if this goes wrong?" at every step produced many of the 40 screens, and they're the ones that decide whether a beginner comes back.
 - **A small survey still changes decisions.** "5 of 7 beginners" is not statistics, but it was enough to move the whole app around one home screen and a weekly streak.
+- **Watch what people do, not only what they say.** The comments were very positive, but the tap data showed where people got lost.
 - **Tracing beats arguing.** Giving every screen an ID linked to a finding made every design choice easy to explain.
 
 ## Repository
@@ -218,6 +275,7 @@ The design is still a set of assumptions until real people use it. In Assignment
 ├── docs/
 │   ├── research/        Assignment 1 report (PDF + Word)
 │   ├── design/          Assignment 2 report, flow diagrams (SVG + PNG), wireframe boards
+│   ├── prototype/       Assignment 3 report (PDF + Word), high-fidelity mockups per flow
 │   └── assets/          Images used in this README, plus every screen as its own PNG
 ├── backend/             Django REST API          (coming in phase 3)
 └── frontend/            React + TypeScript app   (coming in phase 4)
